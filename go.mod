@@ -2,7 +2,7 @@ module github.com/chickenandpork/bazel-rugs-testcontainers
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/testcontainers/testcontainers-go v0.45.0
 
